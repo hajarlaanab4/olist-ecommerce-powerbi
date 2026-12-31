@@ -27,6 +27,9 @@ Comprendre ce qui porte les ventes et suivre la qualité de livraison et la sati
 - L'Alagoas (23,0 %) et le Maranhão (18,9 %) sont les États les plus touchés
 - La note moyenne est de 4,09/5, et la note 5 est de loin la plus fréquente
 
+## Télécharger le fichier Power BI
+[Télécharger le tableau de bord (.pbix, 34,5 Mo)](https://github.com/hajarlaanab4/olist-ecommerce-powerbi/releases/download/v1.0/Dashbord-oliste-3troispage.pbix)
+
 ## Démarche
 1. **Power Query** : import de 8 fichiers CSV, nettoyage et typage des colonnes
 2. **Modélisation** : schéma en étoile avec une table Calendrier
